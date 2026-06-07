@@ -1,2 +1,3 @@
-# family-resilience-builder
-Interactive simulation toolkit for family dynamics, budgeting, and resilience planning under real-life pressures
+# Family Resilience Builder
+
+Simulation toolkit for tight-budget family leadership, ADHD routines, and joy-building.
